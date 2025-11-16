@@ -1,0 +1,58 @@
+.main-header {
+  background-color: #2d3e50;   /* Bleu foncé */
+  padding: 24px 0;
+  color: white;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 24px;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #ffffff;
+  margin-left: -350px;
+
+
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-link {
+  color: #ffffff;
+  font-size: 1rem;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.nav-link:hover {
+  opacity: 0.8;
+}
+
+/* Bouton bleu "Suggestions" */
+.btn-suggestion {
+  background-color: #007bff;
+  color: white;
+  padding: 6px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.2s;
+  font-size: 1.2rem;
+}
+
+.btn-suggestion:hover {
+  background-color: #006adc;
+ 
+}
