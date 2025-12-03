@@ -5,5 +5,6 @@ description : string,
 category : string,
 date : Date,
 status : string,
-likes?: number | null; }
+likes?: number | null;
+isFavorite?: boolean; }
 

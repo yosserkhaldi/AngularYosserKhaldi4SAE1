@@ -1,0 +1,35 @@
+.notfound-container {
+  width: 100vw;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  background: url('/notfound.png') center/cover no-repeat;
+  /* ↑ adapte automatiquement l'image à toute la page */
+}
+
+.notfound-container img {
+  display: none; /* on n'affiche plus l'image dans <img> car elle est en background */
+}
+
+.text-box {
+  text-align: center;
+  color: white;
+  text-shadow: 1px 1px 4px black;
+  margin-top: -20px;
+}
+
+button {
+  margin-top: 20px;
+  padding: 10px 18px;
+  border: none;
+  background-color: #ffffffc4;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
