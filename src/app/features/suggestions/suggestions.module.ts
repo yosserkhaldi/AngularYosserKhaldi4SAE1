@@ -1,22 +1,23 @@
 import { NgModule } from '@angular/core';
 import { CommonModule } from '@angular/common';
-import { FormsModule } from '@angular/forms';   // 👈 ajouter ça
+import { ReactiveFormsModule, FormsModule } from '@angular/forms';
 
 import { SuggestionsRoutingModule } from './suggestions-routing.module';
-import { SuggestionsComponent } from './suggestions.component';
 import { SuggestionListComponent } from './suggestion-list/suggestion-list.component';
 import { SuggestionDetailsComponent } from './suggestion-details/suggestion-details.component';
+import { SuggestionFormComponent } from './suggestion-form/suggestion-form.component';
 
 @NgModule({
   declarations: [
-    SuggestionsComponent,
     SuggestionListComponent,
-    SuggestionDetailsComponent
+    SuggestionDetailsComponent,
+    SuggestionFormComponent
   ],
   imports: [
     CommonModule,
-    FormsModule,             // 👈 et l’ajouter ici
-    SuggestionsRoutingModule
+    SuggestionsRoutingModule,
+    ReactiveFormsModule,  // ✅ pour formGroup, formControlName...
+    FormsModule           // ✅ si tu utilises [(ngModel)] quelque part
   ]
 })
-export class SuggestionsModule { }
+export class SuggestionsModule {}

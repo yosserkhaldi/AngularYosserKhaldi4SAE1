@@ -8,7 +8,7 @@ import { SuggestionDetailsComponent } from './features/suggestions/suggestion-de
 const routes: Routes = [
   { path: '', redirectTo: '/home', pathMatch: 'full' }, // route par défaut
   { path: 'home', component: HomeComponent },
-  
+  //load juste module sugg et on neglige les autres modules 
     {
   path: 'suggestions',
   loadChildren: () => import('./features/suggestions/suggestions.module').then(m => m.SuggestionsModule)

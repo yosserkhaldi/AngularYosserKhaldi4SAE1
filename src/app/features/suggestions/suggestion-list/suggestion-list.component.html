@@ -56,6 +56,12 @@
                   [ngClass]="{ 'favorite-active': s.isFavorite }">
             ❤️
           </button>
+        <a class="btn btn-details" [routerLink]="[s.id]">
+      Détails
+    </a>
+    <a class="btn btn-details" [routerLink]="['/suggestions/add']">
+      Ajouter Suggestion
+    </a>
         </div>
       </footer>
 

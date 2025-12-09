@@ -1,0 +1,99 @@
+/* ------- Carte du formulaire ------- */
+.card {
+  max-width: 650px;
+  margin: 40px auto;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #e5e5e5;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.10);
+}
+
+/* ------- Labels ------- */
+label {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 6px;
+  display: block;
+}
+
+/* ------- Inputs, Select, Textarea ------- */
+.form-control,
+.form-select {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 14px;
+  border-radius: 8px;
+  border: 1px solid #c7c7c7;
+  background: #fff;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 4px rgba(13, 110, 253, 0.4);
+  outline: none;
+}
+
+/* ------- Textarea ------- */
+textarea.form-control {
+  min-height: 120px;
+  resize: vertical;
+}
+
+/* ------- Champs readonly ------- */
+input[readonly] {
+  background: #f5f5f5;
+  cursor: not-allowed;
+  border-color: #ddd;
+}
+
+/* ------- Messages d'erreur ------- */
+.text-danger {
+  margin-top: 4px;
+  font-size: 13px;
+  color: #d9534f !important;
+}
+
+.text-danger small {
+  display: block;
+}
+
+/* ------- Bouton Soumettre ------- */
+.btn-primary {
+  width: 100%;
+  font-size: 15px;
+  padding: 12px;
+  font-weight: 600;
+  background: #0d6efd;
+  border-radius: 8px;
+  border: none;
+  transition: background 0.25s ease;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: #0b5ed7;
+}
+
+.btn-primary:disabled {
+  background: #a8c4ec;
+  cursor: not-allowed;
+}
+
+/* ------- Espacement entre champs ------- */
+.mb-3 {
+  margin-bottom: 20px !important;
+}
+
+/* ------- Responsive ------- */
+@media (max-width: 480px) {
+  .card {
+    padding: 18px;
+  }
+
+  .btn-primary {
+    padding: 10px;
+    font-size: 14px;
+  }
+}

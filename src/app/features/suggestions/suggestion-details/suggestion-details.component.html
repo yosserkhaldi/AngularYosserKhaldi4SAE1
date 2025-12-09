@@ -1,7 +1,23 @@
-<div class="details-container">
-  <h3>Détails de la suggestion {{ id }}</h3>
+<div class="details-container" *ngIf="suggestion; else notFound">
+  <h2>Détails de la suggestion #{{ suggestion.id }}</h2>
 
-  <p>Ici tu peux afficher les informations de la suggestion sélectionnée.</p>
+  <h3>{{ suggestion.title }}</h3>
 
-  <button (click)="goBack()">Retour à la liste</button>
+  <p><strong>Catégorie :</strong> {{ suggestion.category }}</p>
+  <p><strong>Date :</strong> {{ suggestion.date | date:'dd MMM yyyy' }}</p>
+  <p><strong>Statut :</strong> {{ suggestion.status }}</p>
+
+  <p class="description">
+    {{ suggestion.description }}
+  </p>
+
+  <p><strong>Likes :</strong> {{ suggestion.likes }}</p>
+
+  <button (click)="goBack()">Retour</button>
+  <button (click)="goNext()">Next ➜</button>
 </div>
+
+<ng-template #notFound>
+  <p>Suggestion introuvable.</p>
+  <button (click)="goBack()">Retour</button>
+</ng-template>
